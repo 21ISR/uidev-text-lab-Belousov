@@ -11,37 +11,68 @@ body {
     border-radius: 10px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
-h1,
-h2,
-h3 {
+h1{
+    font-size: 35px;
+    text-transform: uppercase;
+    text-align: center;
+    font-family: 'Playfair Display';
 }
-h1 {
-}
-h2 {
+h2{
     margin-top: 20px;
+    text-decoration: underline;
+    font-family: 'Playfair Display';
 }
-h3 {
+p{
+    word-spacing: 10px;
+    font-size: 18px;
+    text-indent: 25px;
 }
-p {
-}
-a {
-}
-a:hover {
-}
-blockquote {
+blockquote{
+    word-spacing: 12px;
+    line-height: 1.6;
+    font-size: 20px;
+    font-style: italic;
+    font-weight: 200;
     background: #eee;
     padding: 10px 20px;
     border-left: 5px solid #0077cc;
     margin: 20px 0;
 }
+.zag{
+    font-size:20px;
+}
+.highlight{
+    background-color: yellow;
+}
+
+h3 {
+    font-family: 'Playfair Display';
+    font-weight: 700;
+    font-style: italic;
+}
+a {
+}
+a:hover {
+}
 ul {
+    line-height: 1.6;
+    list-style-type: square;
     padding-left: 20px;
+}
+.cherck{
+    text-decoration:line-through;
+}
+.regis{
+    text-transform:uppercase;
+}
+.effect{
+    letter-spacing: 5px;
 }
 pre {
     background: #333;
+    color: white;
     padding: 10px;
     border-radius: 5px;
+    font-size: 16px;
     overflow-x: auto;
-}
-.highlight {
 }
